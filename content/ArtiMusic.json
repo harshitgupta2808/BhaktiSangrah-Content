@@ -1,118 +1,125 @@
 {
-  "version": 8,
-  "items": [
-    {
-      "id": "hanuman_aarti",
-      "type": "aarti",
-      "title": "हनुमान आरती",
-      "subtitle": "आरती कीजे हनुमान लला की",
-      "audio_url": "hanuman_aarti.mp3",
-      "license": "CC0 1.0 Universal",
-      "icon": "🐒",
-      "color": "#E65C00",
-      "credit": "Hariharan",
-      "image_url": "HanumanJi.png"
-    },
-    {
-      "id": "mangal_bhavan_amangal_haari",
-      "type": "bhajan",
-      "title": "मंगल भवन अमंगल हारी",
-      "subtitle": "द्रवहु सो दसरथ अजिर बिहारी",
-      "audio_url": "mangal_bhavan.mp3",
-      "license": "Divyansh Shrivastava",
-      "icon": "🚩",
-      "color": "#D84315",
-      "credit": "Divyansh Shrivastava",
-      "image_url": "ShriRam.png"
-    },
-    {
-      "id": "janam_janam_ki_khoj_bataye",
-      "type": "bhajan",
-      "title": "जनम जनम की खोज बताए",
-      "subtitle": "मनवा राम नाम गुण गाए",
-      "audio_url": "janam_janam_ki_khoj_bataye.mp3",
-      "license": "Amarjeevan Tiwari",
-      "icon": "🎵",
-      "color": "#8E24AA",
-      "image_url": "janam_janam_ki_khoj_bataye.png",
-      "credit": "Amarjeevan Tiwari"
-    },
-    {
-      "id": "gayatri_mantra",
-      "type": "mantra",
-      "title": "गायत्री मंत्र",
-      "subtitle": "ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं",
-      "audio_url": "gayatri_mantra.mp3",
-      "license": "CC0 1.0 Universal",
-      "icon": "🕉️",
-      "color": "#E0B75A",
-      "credit": "Wilfredor (Wikimedia Commons)"
-    },
-    {
-      "id": "ganpati_vandana",
-      "type": "aarti",
-      "title": "गणपति वंदना",
-      "subtitle": "गणपति आरती व वंदना",
-      "audio_url": "ganpati_vandana.mp3",
-      "license": "CC0 1.0 Universal",
-      "icon": "🐘",
-      "color": "#E68C40",
-      "credit": "Shri Hari Om Sharan Ji (Wikimedia Commons)"
-    },
-    {
-      "id": "lakshmi_aarti",
-      "type": "aarti",
-      "title": "लक्ष्मी आरती",
-      "subtitle": "ॐ जय लक्ष्मी माता",
-      "audio_url": "lakshmi_aarti.mp3",
-      "license": "CC0 1.0 Universal",
-      "icon": "🪷",
-      "color": "#E0B75A",
-      "credit": "Shri Hari Om Sharan Ji (Wikimedia Commons)"
-    },
-    {
-      "id": "santoshi_mata_aarti",
-      "type": "aarti",
-      "title": "संतोषी माता आरती",
-      "subtitle": "जय संतोषी माता",
-      "audio_url": "santoshi_mata_aarti.mp3",
-      "license": "CC0 1.0 Universal",
-      "icon": "🙏",
-      "color": "#CC5950",
-      "credit": "Shri Hari Om Sharan Ji (Wikimedia Commons)"
-    },
-    {
-      "id": "sanskrit_aarti_chant",
-      "type": "aarti",
-      "title": "संस्कृत आरती पाठ",
-      "subtitle": "श्री राधा गोविंद देव जी, जयपुर",
-      "audio_url": "sanskrit_aarti_chant.mp3",
-      "license": "CC0 1.0 Universal",
-      "icon": "🔔",
-      "color": "#B366A6",
-      "credit": "Aarti Shri Radha Govind Dev Ji, Jaipur (Wikimedia Commons)"
-    },
-    {
-      "id": "bansuri_dhun",
-      "type": "instrumental",
-      "title": "बाँसुरी धुन",
-      "subtitle": "शांत बाँसुरी वादन",
-      "audio_url": "bansuri_dhun.mp3",
-      "license": "Public Domain",
-      "icon": "🪈",
-      "color": "#59B38C",
-      "credit": "Wikimedia Commons (public domain)"
-    },
-    {
-      "id": "puja_ghanta",
-      "type": "instrumental",
-      "title": "पूजा घंटा",
-      "subtitle": "मंदिर के घंटे की मंगल ध्वनि",
-      "audio_url": "puja_ghanta.mp3",
-      "license": "CC0 1.0 Universal",
-      "icon": "🔔",
-      "color": "#E0B75A",
-      "credit": "the_very_Real_Horst (Wikimedia Commons)"
-    }
-  ]
+    "version": 9,
+    "items": [
+        {
+            "id": "hanuman_aarti",
+            "type": "aarti",
+            "title": "हनुमान आरती",
+            "subtitle": "आरती कीजे हनुमान लला की",
+            "audio_url": "hanuman_aarti.mp3",
+            "license": "CC0 1.0 Universal",
+            "icon": "🐒",
+            "color": "#E65C00",
+            "credit": "Hariharan",
+            "image_url": "HanumanJi.png"
+        },
+        {
+            "id": "mangal_bhavan_amangal_haari",
+            "type": "bhajan",
+            "title": "मंगल भवन अमंगल हारी",
+            "subtitle": "द्रवहु सो दसरथ अजिर बिहारी",
+            "audio_url": "mangal_bhavan.mp3",
+            "license": "Divyansh Shrivastava",
+            "icon": "🚩",
+            "color": "#D84315",
+            "credit": "Divyansh Shrivastava",
+            "image_url": "ShriRam.png"
+        },
+        {
+            "id": "janam_janam_ki_khoj_bataye",
+            "type": "bhajan",
+            "title": "जनम जनम की खोज बताए",
+            "subtitle": "मनवा राम नाम गुण गाए",
+            "audio_url": "janam_janam_ki_khoj_bataye.mp3",
+            "license": "Amarjeevan Tiwari",
+            "icon": "🎵",
+            "color": "#8E24AA",
+            "image_url": "janam_janam_ki_khoj_bataye.png",
+            "credit": "Amarjeevan Tiwari"
+        },
+        {
+            "id": "gayatri_mantra",
+            "type": "mantra",
+            "title": "गायत्री मंत्र",
+            "subtitle": "ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं",
+            "audio_url": "gayatri_mantra.mp3",
+            "license": "CC0 1.0 Universal",
+            "icon": "🕉️",
+            "color": "#E0B75A",
+            "credit": "Wilfredor (Wikimedia Commons)",
+            "image_url": "GayatriMaa.jpg"
+        },
+        {
+            "id": "ganpati_vandana",
+            "type": "aarti",
+            "title": "गणपति वंदना",
+            "subtitle": "गणपति आरती व वंदना",
+            "audio_url": "ganpati_vandana.mp3",
+            "license": "CC0 1.0 Universal",
+            "icon": "🐘",
+            "color": "#E68C40",
+            "credit": "Shri Hari Om Sharan Ji (Wikimedia Commons)",
+            "image_url": "GaneshJi.jpg"
+        },
+        {
+            "id": "lakshmi_aarti",
+            "type": "aarti",
+            "title": "लक्ष्मी आरती",
+            "subtitle": "ॐ जय लक्ष्मी माता",
+            "audio_url": "lakshmi_aarti.mp3",
+            "license": "CC0 1.0 Universal",
+            "icon": "🪷",
+            "color": "#E0B75A",
+            "credit": "Shri Hari Om Sharan Ji (Wikimedia Commons)",
+            "image_url": "LakshmiMaa.jpg"
+        },
+        {
+            "id": "santoshi_mata_aarti",
+            "type": "aarti",
+            "title": "संतोषी माता आरती",
+            "subtitle": "जय संतोषी माता",
+            "audio_url": "santoshi_mata_aarti.mp3",
+            "license": "CC0 1.0 Universal",
+            "icon": "🙏",
+            "color": "#CC5950",
+            "credit": "Shri Hari Om Sharan Ji (Wikimedia Commons)",
+            "image_url": "DurgaMaa.jpg"
+        },
+        {
+            "id": "sanskrit_aarti_chant",
+            "type": "aarti",
+            "title": "संस्कृत आरती पाठ",
+            "subtitle": "श्री राधा गोविंद देव जी, जयपुर",
+            "audio_url": "sanskrit_aarti_chant.mp3",
+            "license": "CC0 1.0 Universal",
+            "icon": "🔔",
+            "color": "#B366A6",
+            "credit": "Aarti Shri Radha Govind Dev Ji, Jaipur (Wikimedia Commons)",
+            "image_url": "ShivJi.jpg"
+        },
+        {
+            "id": "bansuri_dhun",
+            "type": "instrumental",
+            "title": "बाँसुरी धुन",
+            "subtitle": "शांत बाँसुरी वादन",
+            "audio_url": "bansuri_dhun.mp3",
+            "license": "Public Domain",
+            "icon": "🪈",
+            "color": "#59B38C",
+            "credit": "Wikimedia Commons (public domain)",
+            "image_url": "KrishnaJi.jpg"
+        },
+        {
+            "id": "puja_ghanta",
+            "type": "instrumental",
+            "title": "पूजा घंटा",
+            "subtitle": "मंदिर के घंटे की मंगल ध्वनि",
+            "audio_url": "puja_ghanta.mp3",
+            "license": "CC0 1.0 Universal",
+            "icon": "🔔",
+            "color": "#E0B75A",
+            "credit": "the_very_Real_Horst (Wikimedia Commons)",
+            "image_url": "VishnuJi.jpg"
+        }
+    ]
 }
